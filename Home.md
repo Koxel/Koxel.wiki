@@ -1,3 +1,4 @@
-# Welcome to the Koxel wiki!
+### Welcome to the Koxel wiki!
+Here you can find guides for the game.
 
-## 
+### Official Modding Guide
