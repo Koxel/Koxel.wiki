@@ -6,3 +6,5 @@ Go to the `Mods` folder in your Koxel installation folder and create a new folde
 2. This contains a file called mods.json. Open this with your preferred editor.
 3. To load more mods, you need to add them to the list called Mods.
 For example: "Mods": ["Koxel", "PixelMod"].
+
+### Now you can add all the stuff you want to add in your mod!
