@@ -2,3 +2,5 @@
 - [**Modding Guide**](https://github.com/Koxel/Koxel/wiki/Modding-Guide)
     - [Setting up your environment](https://github.com/Koxel/Koxel/wiki/Setting-up-your-environment)
     - [Creating your first mod](https://github.com/Koxel/Koxel/wiki/Creating-your-first-mod)
+    - [Setting up the Koxel AssetBundle Creator](https://github.com/Koxel/Koxel/wiki/Setting-up-the-Koxel-AssetBundle-Creator)
+    - [Adding Models](https://github.com/Koxel/Koxel/wiki/Adding-Models)
