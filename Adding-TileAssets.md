@@ -23,7 +23,7 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 #### Configuring your TileAsset
 - `Name`: This is the name of your TileAsset that will be used by the game.  
 - `Model`: This is the name of the model you want to use. This *has* to be the exact same as the model's file name (without file extension).
-- `SpawnChance`: Just play around with the value, the higher it is, the more chance it'll spawn. [WILL CHANGE] 
+- `SpawnChance`: Just play around with the value, the lower it is, the more chance it'll spawn. [WILL CHANGE] 
 - `SizeRange`: [min, max] size. A random value will be generated using these values when the asset gets placed in the world.
 - `Interactions`: A list of [**AssetInteractions**](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions). You should enter their name property here.
 
