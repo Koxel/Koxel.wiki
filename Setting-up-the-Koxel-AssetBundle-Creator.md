@@ -5,7 +5,7 @@ The Koxel AssetBundle Creator is a Unity project, so it requires you to open it 
 2. Open Unity and click `Open`. 
 3. Navigate to the project folder and open it.
 
-#### Creating your mod.
+#### Add your mod.
 1. Right-click in the `Project` view and `Create` -> `Folder`, call it `YourModName`.
 2. Create a folder for every different assetbundle you want to create. (E.g. `Models`)  
   
