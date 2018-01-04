@@ -7,4 +7,6 @@ Go to the `Mods` folder in your Koxel installation folder and create a new folde
 3. To load more mods, you need to add them to the list called Mods.
 For example: "Mods": ["Koxel", "PixelMod"].
 
-### Now you can add all the stuff you want to add in your mod!
+#### Now you can add all the stuff you want to add in your mod!
+- [TileAssets](https://github.com/Koxel/Koxel/wiki/Adding-TileAssets)
+- [Items](https://github.com/Koxel/Koxel/wiki/Adding-Items)
