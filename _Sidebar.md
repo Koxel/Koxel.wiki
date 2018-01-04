@@ -5,6 +5,7 @@
     - [Setting up the Koxel AssetBundle Creator](https://github.com/Koxel/Koxel/wiki/Setting-up-the-Koxel-AssetBundle-Creator)
     - [Adding TileAssets](https://github.com/Koxel/Koxel/wiki/Adding-TileAssets)
     - [Adding AssetInteractions](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions)
+    - [Adding ActionData to TileAssets](https://github.com/Koxel/Koxel/wiki/Adding-ActionData)
     - [Adding Items](https://github.com/Koxel/Koxel/wiki/Adding-Items)
     - [Adding Models](https://github.com/Koxel/Koxel/wiki/Adding-Models)
     - [Adding Sprites](https://github.com/Koxel/Koxel/wiki/Adding-Sprites)
