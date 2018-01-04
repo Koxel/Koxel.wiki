@@ -27,6 +27,9 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 - `SizeRange`: [min, max] size. A random value will be generated using these values when the asset gets placed in the world.
 - `Interactions`: A list of [**AssetInteractions**](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions). You should enter their name property here.
 
+#### Note: you can leave out any attributes you don't want to configure and a default value will be used.
+
+
 #### Example
 ```
 {
@@ -37,5 +40,3 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
     "Interactions": ["Cut Down"]
 }
 ```
-
-#### Note: you can leave out any attributes you don't want to configure and a default value will be used.
