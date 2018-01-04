@@ -1,4 +1,4 @@
-#### Some AssetActions require additional [ActionData](https://github.com/Koxel/Koxel/wiki/Adding-ActionData)
+#### Some AssetActions require additional [ActionData](https://github.com/Koxel/Koxel/wiki/Adding-ActionData).
 #### This is a list of all currently implemented AssetActions.
 * [DestroySelf](https://github.com/Koxel/Koxel/wiki/AssetActions#DestroySelf)
 * [DropItems](https://github.com/Koxel/Koxel/wiki/AssetActions#DropItems)
