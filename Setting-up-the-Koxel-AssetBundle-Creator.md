@@ -1,4 +1,4 @@
-#### This is meant for adding models to your mod.  
+### The Koxel AssetBundle Creator is only meant for adding models to your mod.  
 The Koxel AssetBundle Creator is a Unity project, so it requires you to open it with the Unity Editor.
 
 1. Download or Clone the following repository: [Koxel-AssetBundle-Creator](https://github.com/Koxel/Koxel-AssetBundle-Creator).
