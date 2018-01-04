@@ -8,3 +8,4 @@
     - [Adding Items](https://github.com/Koxel/Koxel/wiki/Adding-Items)
     - [Adding Models](https://github.com/Koxel/Koxel/wiki/Adding-Models)
     - [Adding Sprites](https://github.com/Koxel/Koxel/wiki/Adding-Sprites)
+    - [AssetActions Reference](https://github.com/Koxel/Koxel/wiki/AssetActions)
