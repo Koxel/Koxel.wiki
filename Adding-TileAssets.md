@@ -23,6 +23,6 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 - `Model`: This is the name of the model you want to use. This *has* to be the exact same as the model's file name (without file extension).
 - `SpawnChance`: Just play around with the value, the higher it is, the more chance it'll spawn. [WILL CHANGE] 
 - `SizeRange`: [min, max] size. A random value will be generated using these values when the asset gets placed in the world.
-- `Interactions`: A list of [AssetInteractions](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions).
+- `Interactions`: A list of [**AssetInteractions**](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions).
 
 #### Note: you can leave out any attributes you don't want to configure and a default value will be used.
