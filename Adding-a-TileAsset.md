@@ -7,3 +7,14 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 2. If you haven't already, create a `TileAssets` folder to store all your TileAssets.
 3. Create a new folder called `YourTileAsset` (e.g. `SuperTree`), this is not required but it's good to have everything organised. 
 4. Create a file called `YourTileAsset.asset.json` (e.g. `SuperTree.asset.json`). Again, the name doesn't actually matter, as long as it ends with `.asset.json`.
+5. Open this file in an editor.
+6. Paste in the basic template for a TileAsset.  
+`{}`
+7. Configure this to your wishes.
+
+#### Configuring your TileAsset
+- `Name`: This is the name of your TileAsset that will be used by the game.  
+- `Model`: This is the name of the model you want to use. This *has* to be the exact same as the model's file name (without file extension).
+- `SizeRange`: [min, max] size. A random value will be generated using these values when the asset gets placed in the world.
+
+#### Note: you can leave out any attributes you don't want to configure and a default value will be used.
