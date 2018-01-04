@@ -32,3 +32,5 @@ An AssetInteraction exists of a name, sprite and action sequence.
     "Sequence": ["DropItems", "DestroySelf"]
 }
 ```
+
+### Some Actions in your sequence require additional data per TileAsset. Make sure to check this in the [**AssetActions Reference**](https://github.com/Koxel/Koxel/wiki/AssetActions) and add required [**ActionData**](https://github.com/Koxel/Koxel/wiki/Adding-ActionData)!
