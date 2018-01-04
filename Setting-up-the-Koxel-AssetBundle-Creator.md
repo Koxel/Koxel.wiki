@@ -10,6 +10,7 @@ The Koxel AssetBundle Creator is a Unity project, so it requires you to open it 
 2. Create a folder for every different assetbundle you want to create. (E.g. `Models`)  
   
 #### Building AssetBundles
+When you've added all your models and stuff, you have to build it.  
 1. In the editor, go to the mod folder you created.
 2. Select your models folder (this should include all materials and models) and right-click, choose `Select Dependencies`.
 3. Everything should be selected. In the Inspector window, at the bottom, there is a tab `Asset Labels` and under that `AssetBundle`. 
