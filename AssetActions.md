@@ -4,7 +4,7 @@
 * [DropItems](https://github.com/Koxel/Koxel/wiki/AssetActions#DropItems)
 * [AddToInv](https://github.com/Koxel/Koxel/wiki/AssetActions#AddToInv)
 
-***
+## Reference
 ### DestroySelf
 **Description**: Destroys the object this is used on. This requires no extra ActionData.
 ***
