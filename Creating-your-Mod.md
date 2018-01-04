@@ -1,5 +1,5 @@
 #### Creating a new mod is really simple.  
-Go to the `Mods` folder in your Koxel installation folder and create a new folder with your mod's name, for example `PixelMod`.  
+Go to the `Mods` folder in your Koxel installation folder and create a new folder with your mod's name, for example `TutorialMod`.  
 
 #### To actually load the mod in the game:  
 1. Navigate back the the Koxel installation folder, open the Game folder.
@@ -9,7 +9,7 @@ Go to the `Mods` folder in your Koxel installation folder and create a new folde
 {
     "Mods": [
         "Koxel",
-        "PixelMod"
+        "TutorialMod"
     ]
 }
 ```
