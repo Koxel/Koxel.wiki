@@ -11,11 +11,11 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 6. Paste in the basic template for a TileAsset.  
 ```
 {
-    "Name": "Small Tree",
-    "Model": "Tree",
-    "SpawnChance": 3,
+    "Name": "New Asset",
+    "Model": "ModelName",
+    "SpawnChance": 1,
     "SizeRange": [0.2, 0.5],
-    "Interactions": ["Cut Down"]
+    "Interactions": ["New AssetInteraction"]
 }
 ```
 7. Configure this to your wishes.
@@ -26,5 +26,16 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 - `SpawnChance`: Just play around with the value, the higher it is, the more chance it'll spawn. [WILL CHANGE] 
 - `SizeRange`: [min, max] size. A random value will be generated using these values when the asset gets placed in the world.
 - `Interactions`: A list of [**AssetInteractions**](https://github.com/Koxel/Koxel/wiki/Adding-AssetInteractions).
+
+#### Example
+```
+{
+    "Name": "Small Tree",
+    "Model": "Tree",
+    "SpawnChance": 3,
+    "SizeRange": [0.2, 0.5],
+    "Interactions": ["Cut Down"]
+}
+```
 
 #### Note: you can leave out any attributes you don't want to configure and a default value will be used.
