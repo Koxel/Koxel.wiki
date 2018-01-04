@@ -23,3 +23,12 @@ An AssetInteraction exists of a name, sprite and action sequence.
 - `Sequence`: A list of [**AssetActions**](https://github.com/Koxel/Koxel/wiki/AssetActions) names. You can't make these Actions yourself, you can only use the predefined ones.
 
 #### Note: you can leave out any attributes you don't want to configure and a default value will be used.
+
+#### Example:
+```
+{
+    "Name": "Cut Down",
+    "Sprite": "Icons/Tools/Axe.png",
+    "Sequence": ["DropItems", "DestroySelf"]
+}
+```
