@@ -12,6 +12,6 @@ This is the folder where all of your mods should be placed in.
 `{  
     "Mods": [  
         "Koxel",  
-        "PixelMod"  
+        "TutorialMod"  
     ]  
 }`  (this is case-sensitive).
