@@ -9,13 +9,15 @@ In this guide we'll only be focusing on creating a tree with custom properties, 
 4. Create a file called `YourTileAsset.asset.json` (e.g. `SmallTree.asset.json`). Again, the name doesn't actually matter, as long as it ends with `.asset.json`.
 5. Open this file in an editor.
 6. Paste in the basic template for a TileAsset.  
-`{
+```
+{
     "Name": "Small Tree",
     "Model": "Tree",
     "SpawnChance": 3,
     "SizeRange": [0.2, 0.5],
     "Interactions": ["Cut Down"]
-}`
+}
+```
 7. Configure this to your wishes.
 
 #### Configuring your TileAsset
