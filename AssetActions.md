@@ -16,6 +16,10 @@
     {
         "Item": "ItemName",
         "Chance": 100
+    },
+    {
+        "Item": "ItemName",
+        "Chance": 50
     }
 ]
 ```
