@@ -8,12 +8,11 @@ To be able to mod Koxel, you need to have a code or text editor. I personally us
 This is the folder where all of your mods should be placed in.
 4. If you navigate back the the Koxel installation folder, open the `Game` folder.
 5. This contains a file called `mods.json`. Open this with your preferred editor.
-6. To load more mods, you need to add them to the list called `Mods`.  
-For example:  
+6. To load more mods, you need to add them to the list called `Mods`. For example:  
 `{
     "Mods": [
         "Koxel",
         "PixelMod"
     ]
-}`
+}` (this is case-sensitive)
 #### Next: 
