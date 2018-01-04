@@ -19,4 +19,4 @@ When you've added all your models and stuff, you have to build it.
 6. Now in the top of the editor, click `Assets` in the toolbar, then choose `Build AssetBundles`.
 7. Your assetbundles should be built to `Assets/AssetBundles` folder of this project.
   
-#### There is a naming rule that applies to assetbundles. Always name them `yourmodname_` + `packname`. Packname has to be a known name by the game. So for a models bundle: `pixelmod_models`.
+#### There is a naming rule that applies to assetbundles. Always name them `yourmodname_` + `bundle`. Bundle has to be a known name by the game. So for a models bundle: `pixelmod_models`.
