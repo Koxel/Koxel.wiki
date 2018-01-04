@@ -16,4 +16,5 @@ This is the folder where all of your mods should be placed in.
         "TutorialMod"  
     ]  
 }
-```  (this is case-sensitive).
+```
+(this is case-sensitive).
