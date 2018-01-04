@@ -19,7 +19,7 @@ An AssetInteraction exists of a name, sprite and action sequence.
 
 #### Configuring your AssetInteractions
 - `Name`: This is the name of your AssetInteractions that will be used by the game.  
-- `Sprite`: This is the path + name to the sprite you want to use. This works between mods: `Mod1/SpritesSubFolder/CoolIcon.png` will be found by doing `SubFolder/CoolIcon.png`.
+- `Sprite`: This is the path + name to the sprite you want to use. This works between mods: `Mod1/Sprites/SubFolder/CoolIcon.png` will be found by every mod by doing `SubFolder/CoolIcon.png`.
 - `Sequence`: A list of [**AssetActions**](https://github.com/Koxel/Koxel/wiki/AssetActions) names. You can't make these Actions yourself, you can only use the predefined ones.
 
 #### Note: you can leave out any attributes you don't want to configure and a default value will be used.
