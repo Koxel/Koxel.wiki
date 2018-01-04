@@ -15,4 +15,3 @@ This is the folder where all of your mods should be placed in.
         "PixelMod"  
     ]  
 }`  (this is case-sensitive).
-#### Next: 
